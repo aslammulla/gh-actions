@@ -8,4 +8,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: test-workflow
-      - run: echo "this is my first workflow"
+        run: echo "this is my first workflow"
